@@ -4,8 +4,6 @@ package-lock.json
 yarn.lock
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Database
@@ -24,7 +22,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -37,3 +34,4 @@ Thumbs.db
 # Temp files
 tmp/
 temp/
+config.bat
